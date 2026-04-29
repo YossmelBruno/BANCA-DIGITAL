@@ -5,10 +5,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "backend": "node src/app/server.js",
-    "start": "node src/app/server.js",
+    "start": "node init && node src/app/server.js",
     "lint": "eslint .",
     "preview": "vite preview"
   },
